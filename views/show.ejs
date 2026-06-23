@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <title>Document</title>
+  </head>
+
+  <body class="">
+    <div
+      class="flex flex-col py-5 mt-3 ml-70 bg-sky-200 w-200 min-h-auto scrollbar-thin overflow-auto rounded-2xl"
+    >
+      <h1
+        class="flex text-black bg-white justify-center items-center w-130 h-15 ml-35 text-3xl font-bold tracking-wider rounded-2xl"
+      >
+        All Tasks Details
+      </h1>
+
+      <h2 class="text-black text-xl font-bold py-5 px-7.5"><%= filename %></h2>
+
+      <p class="text-black text-justify italic text-xl ml-8 mr-8">
+        <i class="fa-solid fa-right-long"></i>
+        <%= filedata %>
+      </p>
+
+      <a
+        class="flex justify-center item-center bg-white hover:not-focus:bg-sky-300 h-8 w-20 py-2 ml-6 mt-10 rounded"
+        href="/"
+        ><i class="fa-solid fa-arrow-left-long"> Back</i></a
+      >
+    </div>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <a class="absolute text-center text-xl ml-59 bg-green-100 min-h-5 min-w-10 rounded shadow-lg transition-all duration-100
+    active:translate-y-1 active:shadow-sm" href="/"
+      ><i class="fa-solid fa-arrow-left-long"></i
+    ></a>
+    <div
+      class="flex justify-center bg-green-100 mt-3 ml-70 min-h-60 w-200 rounded"
+    >
+      <div class="flex justify-center item-center">
+        <form action="/edit" method="post">
+          <input
+            class="block px-5 py-2 w-170 h-10 rounded-md bg-white text-zinc-400 mt-5"
+            type="text"
+            placeholder=""
+            name="previous"
+            value="<%= filename %>"
+            readonly
+          />
+          <textarea
+            class="block px-5.5 w-170 h-15 rounded-md mt-5 py-2 bg-white text-black resize-none"
+            placeholder=""
+            name="new" 
+          ></textarea>
+
+          <input
+            class="bg-yellow-500 text-black mt-5 px-4 py-3 rounded-md float-right shadow-lg transition-all duration-100
+            active:translate-y-1 active:shadow-sm"
+            type="submit"
+            value="Update name"
+          />
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
